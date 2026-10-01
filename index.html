@@ -4,513 +4,915 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Christopher Somoye | Portfolio</title>
+    <title>Christopher Somoye | Mobile Engineer &amp; Geospatial AI Developer</title>
+    <meta name="description"
+        content="Portfolio of Christopher Somoye (Somoye Christopher Adedeji) — Mobile Developer &amp; Geospatial AI Engineer with 4+ years building high-performance Flutter applications, offline-first spatial systems, and on-device ML models.">
+    <meta name="author" content="Christopher Somoye">
+
+    <!-- Open Graph / Social Cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dejisomoye.me/">
+    <meta property="og:title" content="Christopher Somoye | Mobile Engineer &amp; Geospatial AI Developer">
+    <meta property="og:description"
+        content="Crafting seamless iOS &amp; Android Flutter apps, offline-first spatial systems, and edge computer vision diagnostics.">
+    <meta property="og:image" content="https://dejisomoye.me/assets/images/profile.jpg">
+    <link rel="canonical" href="https://dejisomoye.me/">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/layout.css">
     <link rel="stylesheet" href="styles/components.css">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 </head>
 
 <body>
-    <main class="split-landing">
-        <section class="split-side mobile-side" id="mobileLink">
-            <div class="split-content">
-                <h2>Mobile<br>Developer</h2>
-                <p>Crafting seamless iOS & Android experiences.</p>
-                <div class="cta-arrow">→</div>
+    <!-- Interactive Background Canvas -->
+    <canvas id="ambient-canvas"></canvas>
+    <div class="ambient-glow-top"></div>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">
+                <img src="assets/images/profile.jpg" alt="Christopher Somoye" class="nav-avatar-mini">
+                <div class="nav-title">
+                    <span class="nav-name">Christopher Somoye</span>
+                    <span class="nav-status">
+                        <span class="status-dot"></span> Available for Hire
+                    </span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-primary">Let's Connect</a>
+                <button class="nav-toggle-btn" id="navToggleBtn" aria-label="Toggle navigation menu"
+                    aria-expanded="false">☰</button>
             </div>
-            <div class="overlay"></div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <header class="hero-section" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Profile Portrait with Glowing Aura -->
+                    <div class="hero-profile-wrapper">
+                        <div class="hero-profile-glow"></div>
+                        <img src="assets/images/profile.jpg" alt="Christopher Somoye" class="hero-profile-img">
+                    </div>
+
+                    <!-- Specialty Badge -->
+                    <div class="hero-badge">
+                        <span>⚡ Flutter Engineer</span>
+                        <span>•</span>
+                        <span>🌍 Geospatial AI Specialist</span>
+                    </div>
+
+                    <!-- Impact Headline -->
+                    <h1 class="hero-title">
+                        Building Scalable <span class="gradient-mobile">Mobile Apps</span> &amp; Intelligent <span
+                            class="gradient-geo">Spatial Systems</span>
+                    </h1>
+
+                    <!-- Lead Paragraph -->
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Christopher Adedeji Somoye</strong> — a Mobile &amp; Geospatial Developer with
+                        <strong>4+ years of production experience</strong>. I specialize in high-performance Flutter
+                        applications, offline-first architectures, computer vision edge diagnostics, and PostGIS spatial
+                        pipelines.
+                    </p>
+
+                    <!-- Hero Call to Actions -->
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Featured Work</span>
+                            <span>↓</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                            <span>→</span>
+                        </a>
+                        <a href="https://github.com/chris-netizen" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary" title="View GitHub Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+
+                    <!-- Metrics Ribbon -->
+                    <div class="metrics-ribbon">
+                        <div class="metric-item">
+                            <span class="metric-value gradient-mobile">4+</span>
+                            <span class="metric-label">Years Experience</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value gradient-text">6+</span>
+                            <span class="metric-label">Shipped Apps &amp; Tools</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value gradient-geo">40%</span>
+                            <span class="metric-label">Accuracy &amp; Speed Boost</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value gradient-text">90%</span>
+                            <span class="metric-label">Edge AI Precision</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Expertise Section -->
+        <section class="section" id="expertise">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="section-tag">Core Disciplines</span>
+                    <h2 class="section-title">Two Worlds. One Unified Engineer.</h2>
+                    <p class="section-description">
+                        Bridging high-performance client engineering with rigorous spatial analytics and machine
+                        learning to deliver resilient products.
+                    </p>
+                </div>
+
+                <div class="expertise-grid">
+                    <!-- Mobile Engineering Card -->
+                    <div class="expertise-card mobile-domain">
+                        <div class="expertise-icon-wrap">📱</div>
+                        <h3 class="expertise-title">Mobile Engineering</h3>
+                        <p class="expertise-summary">
+                            Developing production-grade iOS &amp; Android applications using Flutter and Dart. Strong
+                            advocate for Clean Architecture, robust state management, and offline-first data
+                            synchronization.
+                        </p>
+                        <ul class="expertise-highlights">
+                            <li>
+                                <svg width="16" height="16" fill="var(--mobile-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Architectures:</strong> Clean Architecture, MVVM, Feature-First</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--mobile-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>State &amp; Networking:</strong> Riverpod, Bloc, GetX, Dio, WebSockets</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--mobile-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Offline &amp; Storage:</strong> SQLite, Isar, Hive, Background Sync</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--mobile-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Integrations:</strong> Mapbox SDK, Firebase, Payment Gateways (Paystack/Stripe)</span>
+                            </li>
+                        </ul>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill highlight-mobile">Flutter</span>
+                            <span class="skill-pill highlight-mobile">Dart</span>
+                            <span class="skill-pill highlight-mobile">Bloc</span>
+                            <span class="skill-pill highlight-mobile">Riverpod</span>
+                            <span class="skill-pill highlight-mobile">Offline-First</span>
+                        </div>
+                    </div>
+
+                    <!-- Geospatial & Edge AI Card -->
+                    <div class="expertise-card geo-domain">
+                        <div class="expertise-icon-wrap">🌐</div>
+                        <h3 class="expertise-title">Geospatial AI &amp; GIS</h3>
+                        <p class="expertise-summary">
+                            Leveraging satellite remote sensing, PostGIS spatial databases, and on-device machine
+                            learning to solve geographic, environmental, and spatial optimization challenges.
+                        </p>
+                        <ul class="expertise-highlights">
+                            <li>
+                                <svg width="16" height="16" fill="var(--geo-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Remote Sensing:</strong> Sentinel SAR Flood Mapping, Optical Satellite Processing</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--geo-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Spatial Databases:</strong> PostGIS, PostgreSQL, GeoPandas, Shapely</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--geo-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>Edge AI &amp; Vision:</strong> TensorFlow Lite, PyTorch, On-Device Diagnostics</span>
+                            </li>
+                            <li>
+                                <svg width="16" height="16" fill="var(--geo-primary)" viewBox="0 0 24 24">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                                </svg>
+                                <span><strong>GIS Suites:</strong> Google Earth Engine, ArcGIS Pro, QGIS, Coordinate Datum Conversion</span>
+                            </li>
+                        </ul>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill highlight-geo">Google Earth Engine</span>
+                            <span class="skill-pill highlight-geo">PostGIS</span>
+                            <span class="skill-pill highlight-geo">TensorFlow Lite</span>
+                            <span class="skill-pill highlight-geo">SAR Remote Sensing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <div class="center-identity">
-            <div class="profile-frame">
-                <img src="assets/images/profile.jpg" alt="Profile" class="profile-img">
-            </div>
-            <h1>I Build Solutions</h1>
-            <p>Select a universe to explore</p>
-        </div>
+        <!-- Featured Projects Section -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="section-tag">Portfolio Matrix</span>
+                    <h2 class="section-title">Featured Production Projects</h2>
+                    <p class="section-description">
+                        Explore deployed mobile applications, geospatial intelligence systems, and machine learning
+                        utilities. Click any project preview to inspect full screenshots.
+                    </p>
+                </div>
 
-        <section class="split-side geo-side" id="geoLink">
-            <div class="split-content">
-                <h2>Geospatial<br>Developer</h2>
-                <p>Mapping data to real-world insights.</p>
-                <div class="cta-arrow">←</div>
+                <!-- Category Filters -->
+                <div class="projects-filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Projects (9)</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="geo">Geospatial &amp; GIS</button>
+                    <button class="filter-btn" data-filter="ai">AI &amp; Machine Learning</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Project 1: FloodLens -->
+                    <article class="project-card" data-category="geo ai">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/geo_floodlens_01.png"]'
+                            data-gallery-title="FloodLens: Satellite SAR Flood &amp; Infrastructure Intelligence">
+                            <img src="assets/images/geo_floodlens_01.png" alt="FloodLens SAR Flood Mapping"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">Sentinel-1 SAR &bull; GeoAI</span>
+                            <span class="project-gallery-indicator">📸 Live App Preview</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">FloodLens: SAR Flood &amp; Impact Intelligence</h3>
+                            <p class="project-description">
+                                Emergency disaster intelligence platform combining <strong>Sentinel-1 SAR radar change detection</strong> with OpenStreetMap to automatically map flood extents and quantify exposed infrastructure (schools, clinics, and submerged transit roads) in real-time. Built for Map&lt;&gt;kathon 2026.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Sentinel-1 SAR</span>
+                                <span class="tag-pill">Google Earth Engine</span>
+                                <span class="tag-pill">OpenStreetMap</span>
+                                <span class="tag-pill">Postpass / SQL</span>
+                                <span class="tag-pill">Streamlit / Python</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/geo_floodlens_01.png"]'
+                                    data-gallery-title="FloodLens: Satellite SAR Flood &amp; Infrastructure Intelligence">Preview</button>
+                                <a href="https://floodlens.streamlit.app" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Launch Live App ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Soole -->
+                    <article class="project-card" data-category="mobile geo">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/mobile_soole_01.jpg", "assets/images/mobile_soole_02.jpg", "assets/images/mobile_soole_03.jpg", "assets/images/mobile_soole_04.jpg"]'
+                            data-gallery-title="Soole: Car Pooling &amp; Ride Navigation">
+                            <img src="assets/images/mobile_soole_01.jpg" alt="Soole Ride Sharing"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-mobile">Mobile &bull; Geo</span>
+                            <span class="project-gallery-indicator">📸 4 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Soole: Car Pooling &amp; Navigation</h3>
+                            <p class="project-description">
+                                A comprehensive real-time ride-sharing application connecting commuters and drivers.
+                                Features Mapbox turn-by-turn navigation, route optimization, in-app digital wallet, and
+                                live GPS vehicle tracking.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Flutter</span>
+                                <span class="tag-pill">Mapbox GL</span>
+                                <span class="tag-pill">Real-time GPS</span>
+                                <span class="tag-pill">Digital Wallet</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/mobile_soole_01.jpg", "assets/images/mobile_soole_02.jpg", "assets/images/mobile_soole_03.jpg", "assets/images/mobile_soole_04.jpg"]'
+                                    data-gallery-title="Soole: Car Pooling &amp; Ride Navigation">Screenshots</button>
+                                <a href="https://drive.google.com/drive/folders/1zAkAOariN59Vz9ICpu6Y1cKxQY9SAYdm?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mobile">Download
+                                    APK</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Skrind -->
+                    <article class="project-card" data-category="mobile ai">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/mobile_skrind_01.png", "assets/images/mobile_skrind_02.png", "assets/images/mobile_skrind_03.png"]'
+                            data-gallery-title="Skrind: Edge AI Medical Diagnostics">
+                            <img src="assets/images/mobile_skrind_01.png" alt="Skrind Medical AI"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-ai">Edge AI &bull; Flutter</span>
+                            <span class="project-gallery-indicator">📸 3 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Skrind: Edge AI Diagnostics</h3>
+                            <p class="project-description">
+                                Medical diagnostic mobile system running on-device computer vision models achieving
+                                <strong>90% diagnostic accuracy</strong>. Engineered with offline resilience for remote
+                                clinical environments without reliable connectivity.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">TensorFlow Lite</span>
+                                <span class="tag-pill">Flutter / Bloc</span>
+                                <span class="tag-pill">Computer Vision</span>
+                                <span class="tag-pill">FastAPI</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/mobile_skrind_01.png", "assets/images/mobile_skrind_02.png", "assets/images/mobile_skrind_03.png"]'
+                                    data-gallery-title="Skrind: Edge AI Medical Diagnostics">Screenshots</button>
+                                <a href="https://play.google.com/store/apps/details?id=com.project.skrind"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Play
+                                    Store</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: LOCI -->
+                    <article class="project-card" data-category="mobile geo">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/loci_milsat_01.png", "assets/images/loci_milsat_02.png", "assets/images/loci_milsat_03.png"]'
+                            data-gallery-title="LOCI: Location Intelligence System">
+                            <img src="assets/images/loci_milsat_01.png" alt="LOCI Milsat" class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">Geospatial Mobile</span>
+                            <span class="project-gallery-indicator">📸 3 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">LOCI: Location Intelligence</h3>
+                            <p class="project-description">
+                                Replaced paper-based census collection with a spatially-aware mobile system, improving
+                                location accuracy by <strong>40%</strong> in unmapped regions via offline-first data
+                                synchronization and PostGIS validation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Flutter</span>
+                                <span class="tag-pill">Mapbox GL</span>
+                                <span class="tag-pill">PostGIS</span>
+                                <span class="tag-pill">Spatial QA</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/loci_milsat_01.png", "assets/images/loci_milsat_02.png", "assets/images/loci_milsat_03.png"]'
+                                    data-gallery-title="LOCI: Location Intelligence System">Screenshots</button>
+                                <a href="https://play.google.com/store/apps/details?id=com.milsat.loci" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Play Store</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Field-Ready Data Collector -->
+                    <article class="project-card" data-category="mobile geo">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/geo_loci_01.jpg", "assets/images/geo_loci_02.jpg", "assets/images/geo_loci_03.jpg"]'
+                            data-gallery-title="Field-Ready Geospatial Data Collector">
+                            <img src="assets/images/geo_loci_02.jpg" alt="Field Data Collector"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">Field Tool &bull; GPS</span>
+                            <span class="project-gallery-indicator">📸 3 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Field Geospatial Data Collector</h3>
+                            <p class="project-description">
+                                A robust field collection tool enforcing strict 5-meter GPS accuracy validation.
+                                Equipped with vector tile caching and complete offline persistence for surveyors in
+                                zero-network remote zones.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Flutter</span>
+                                <span class="tag-pill">Mapbox</span>
+                                <span class="tag-pill">5m GPS Filter</span>
+                                <span class="tag-pill">Offline Sync</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/geo_loci_01.jpg", "assets/images/geo_loci_02.jpg", "assets/images/geo_loci_03.jpg"]'
+                                    data-gallery-title="Field-Ready Geospatial Data Collector">Screenshots</button>
+                                <a href="https://drive.google.com/drive/folders/1mbxVO9dw2nKrnTkZL_TmGWTYeBr4wYvm?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">Download
+                                    APK</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Datum Converter -->
+                    <article class="project-card" data-category="mobile geo">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/mobile_datum_01.jpg", "assets/images/mobile_datum_02.jpg", "assets/images/mobile_datum_03.jpg"]'
+                            data-gallery-title="Datum Converter: Spatial Coordinate Utility">
+                            <img src="assets/images/mobile_datum_02.jpg" alt="Datum Converter"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">Spatial Utilities</span>
+                            <span class="project-gallery-indicator">📸 3 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Datum Converter Utility</h3>
+                            <p class="project-description">
+                                An internal mobile spatial tool built for the survey department to automate mathematical
+                                coordinate transformations between Local and Minna Datums (UTM), eradicating manual
+                                field calculation errors.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Flutter</span>
+                                <span class="tag-pill">Coordinate Systems</span>
+                                <span class="tag-pill">Minna Datum</span>
+                                <span class="tag-pill">Offline Engine</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/mobile_datum_01.jpg", "assets/images/mobile_datum_02.jpg", "assets/images/mobile_datum_03.jpg"]'
+                                    data-gallery-title="Datum Converter: Spatial Coordinate Utility">Screenshots</button>
+                                <a href="https://drive.google.com/drive/folders/1P6Rt4p-xiBJGTcFwFuqAHoeY9zww61gY?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">Download
+                                    APK</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: State-Wide Survey Digitization -->
+                    <article class="project-card" data-category="geo">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/geo_engis_01.jpg", "assets/images/geo_engis_02.jpg", "assets/images/geo_engis_03.jpg"]'
+                            data-gallery-title="State-Wide Survey Digitization &amp; Spatial QA">
+                            <img src="assets/images/geo_engis_01.jpg" alt="State Survey Digitization"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">PostGIS &bull; GIS</span>
+                            <span class="project-gallery-indicator">📸 3 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">State-Wide Survey Digitization</h3>
+                            <p class="project-description">
+                                Enterprise Spatial Data Infrastructure at ENGIS. Spearheaded the migration of historical
+                                paper cadastral survey plans using QGIS directly integrated with an authoritative PostGIS spatial database, with rigorous boundary QA in ArcGIS Pro against high-res satellite imagery.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">PostGIS</span>
+                                <span class="tag-pill">QGIS</span>
+                                <span class="tag-pill">ArcGIS Pro</span>
+                                <span class="tag-pill">PostgreSQL</span>
+                                <span class="tag-pill">Cadastral QA</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/geo_engis_01.jpg", "assets/images/geo_engis_02.jpg", "assets/images/geo_engis_03.jpg"]'
+                                    data-gallery-title="State-Wide Survey Digitization &amp; Spatial QA">Inspect
+                                    Screenshots</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 7: Desktop Geological Analysis -->
+                    <article class="project-card" data-category="geo ai">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/geo_dips_stereonet.png"]'
+                            data-gallery-title="Desktop Geological Stereonet &amp; Kinematic Analysis">
+                            <img src="assets/images/geo_dips_stereonet.png" alt="DIPS Replica GUI"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-geo">Python &bull; Analytics</span>
+                            <span class="project-gallery-indicator">📸 1 Screen</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Desktop Geological Analysis</h3>
+                            <p class="project-description">
+                                Industry-grade replica of DIPS geotechnical software for structural geologists.
+                                Performs stereographic projections, kinematic slope stability analysis, and planar/wedge
+                                failure assessments.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Python</span>
+                                <span class="tag-pill">PyQt GUI</span>
+                                <span class="tag-pill">Matplotlib</span>
+                                <span class="tag-pill">Stereonet Engine</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/geo_dips_stereonet.png"]'
+                                    data-gallery-title="Desktop Geological Stereonet &amp; Kinematic Analysis">Screenshots</button>
+                                <a href="https://drive.google.com/drive/folders/17xVTExhNlpoAX4qWqp8q9_wi-eVRc_dT?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">Download
+                                    Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 8: Devotional Youth App -->
+                    <article class="project-card" data-category="mobile">
+                        <div class="project-thumbnail-wrapper"
+                            data-gallery='["assets/images/mobile_devotional_01.png", "assets/images/mobile_devotional_02.png"]'
+                            data-gallery-title="Youth Devotional &amp; Bible Platform">
+                            <img src="assets/images/mobile_devotional_01.png" alt="Devotional Youth App"
+                                class="project-thumbnail">
+                            <span class="project-overlay-badge badge-mobile">Mobile &bull; Audio</span>
+                            <span class="project-gallery-indicator">📸 2 Screens</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Youth Mind Devotional App</h3>
+                            <p class="project-description">
+                                Accessible spiritual platform featuring 4 Bible translations, text-to-speech audio
+                                reading, local journaling, and daily bookmarking built with SQLite and Provider state
+                                management.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag-pill">Flutter</span>
+                                <span class="tag-pill">Provider</span>
+                                <span class="tag-pill">SQLite</span>
+                                <span class="tag-pill">Text-to-Speech</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-secondary"
+                                    data-gallery='["assets/images/mobile_devotional_01.png", "assets/images/mobile_devotional_02.png"]'
+                                    data-gallery-title="Youth Devotional &amp; Bible Platform">Screenshots</button>
+                                <a href="https://play.google.com/store/apps/details?id=com.methodist.youthmind"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mobile">Play
+                                    Store</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-            <div class="overlay"></div>
+        </section>
+
+        <!-- Experience & Education Timeline -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="section-tag">Career Journey</span>
+                    <h2 class="section-title">Experience &amp; Education</h2>
+                    <p class="section-description">
+                        Track record of delivering production software, optimizing user-critical architectures, and
+                        leading spatial workflows.
+                    </p>
+                </div>
+
+                <div class="timeline-container">
+                    <!-- Experience 1: Acceede -->
+                    <div class="timeline-item">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Mobile Developer (Flutter)</h3>
+                                    <span class="timeline-company">Acceede &bull; Lagos, Nigeria (Remote)</span>
+                                </div>
+                                <span class="timeline-badge font-mono">March 2024 – Present</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Architected and launched a cross-platform school management system (Teacher &amp;
+                                    Parent apps) on Google Play &amp; App Store using Flutter/MVVM, streamlining
+                                    operations by 30%.</li>
+                                <li>Optimized application performance with GetX and Dio, slashing app crash rates by 75%
+                                    and cutting cold launch load times by 40%.</li>
+                                <li>Integrated secure payment processing gateways achieving a 99.9% seamless transaction
+                                    completion rate.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2: ENGIS -->
+                    <div class="timeline-item geo-node">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">GIS Analyst &amp; Developer</h3>
+                                    <span class="timeline-company">ENGIS &bull; Enugu, Nigeria</span>
+                                </div>
+                                <span class="timeline-badge font-mono">Sept 2025 – Aug 2026</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Spearheaded the digitization and migration of state-wide land survey records using QGIS directly connected to a central PostGIS database.</li>
+                                <li>Built the 'Datum Converter' Flutter tool to automate local-to-Minna coordinate conversions, eliminating manual transcription errors across survey crews.</li>
+                                <li>Executed spatial QA, boundary verification, and topology checks using ArcGIS Pro and high-resolution multispectral satellite imagery.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3: Skrind -->
+                    <div class="timeline-item">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Mobile Dev &amp; ML Engineer</h3>
+                                    <span class="timeline-company">Skrind &bull; Remote</span>
+                                </div>
+                                <span class="timeline-badge font-mono">Feb 2024 – Jan 2025</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Built a specialized medical diagnostics application with Flutter &amp; Bloc,
+                                    embedding an edge computer vision pipeline achieving 90% diagnostic accuracy.</li>
+                                <li>Designed scalable FastAPI &amp; Docker backends for confidential, HIPAA-compliant
+                                    medical data exchanges.</li>
+                                <li>Engineered an offline-first data synchronization engine to guarantee diagnostic
+                                    reliability in rural, low-connectivity clinics.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 4: Milsat Technologies -->
+                    <div class="timeline-item">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Mobile &amp; Geospatial Developer</h3>
+                                    <span class="timeline-company">Milsat Technologies LTD &bull; Abuja, Nigeria</span>
+                                </div>
+                                <span class="timeline-badge font-mono">July 2023 – Aug 2024</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Led development of flagship geospatial mobile apps (LOCI &amp; VCN), contributing to
+                                    a 50% revenue growth for commercial mapping offerings.</li>
+                                <li>Improved field census data collection accuracy by 40% using geometry snapping and
+                                    offline polygon validation rules.</li>
+                                <li>Engineered location-based tracking for Veterinary Council of Nigeria practitioners.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 5: DSC -->
+                    <div class="timeline-item geo-node">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Machine Learning Tutor</h3>
+                                    <span class="timeline-company">Developer Student Clubs &bull; Akure, Nigeria</span>
+                                </div>
+                                <span class="timeline-badge font-mono">March 2020 – Dec 2021</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Mentored students in Python, Data Science, and Machine Learning algorithms with an
+                                    85% course satisfaction rating.</li>
+                                <li>Ranked in the top 15% across multiple Zindi Africa Machine Learning competitive
+                                    benchmarks (terrain analysis, classification).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="timeline-item geo-node">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">B.Tech in Remote Sensing &amp; Geospatial Information
+                                        Systems</h3>
+                                    <span class="timeline-company">Federal University of Technology Akure (FUTA)</span>
+                                </div>
+                                <span class="timeline-badge font-mono">GPA: 4.25 / 5.00</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li><strong>Honors &amp; Awards:</strong> 1st Place Winner — DITCH PLASTIC HACKATHON
+                                    (Geospatial AI for marine &amp; urban plastic pollution tracking).</li>
+                                <li><strong>Core Rigor:</strong> Digital Image Processing, Satellite Remote Sensing, SAR
+                                    Interferometry, Geostatistics, Python Numerical Computing.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Matrix -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header-center">
+                    <span class="section-tag">Capabilities</span>
+                    <h2 class="section-title">Technical Skills Matrix</h2>
+                    <p class="section-description">
+                        Curated toolset and technologies honed across production engineering and spatial research.
+                    </p>
+                </div>
+
+                <div class="skills-categories-grid">
+                    <!-- Mobile Development -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon"
+                                style="background: var(--mobile-bg-tint); color: var(--mobile-primary);">📱</div>
+                            <h3 class="skill-category-title">Mobile Engineering</h3>
+                        </div>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill highlight-mobile">Flutter / Dart (Advanced)</span>
+                            <span class="skill-pill">Clean Architecture</span>
+                            <span class="skill-pill">Riverpod</span>
+                            <span class="skill-pill">Bloc Pattern</span>
+                            <span class="skill-pill">GetX</span>
+                            <span class="skill-pill">Offline-First SQLite</span>
+                            <span class="skill-pill">Mapbox Mobile SDK</span>
+                            <span class="skill-pill">In-App Payments</span>
+                            <span class="skill-pill">Firebase Auth &amp; Firestore</span>
+                        </div>
+                    </div>
+
+                    <!-- Geospatial & Remote Sensing -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon"
+                                style="background: var(--geo-bg-tint); color: var(--geo-primary);">🌍</div>
+                            <h3 class="skill-category-title">Geospatial &amp; GIS</h3>
+                        </div>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill highlight-geo">Google Earth Engine</span>
+                            <span class="skill-pill highlight-geo">PostGIS / PostgreSQL</span>
+                            <span class="skill-pill">ArcGIS Pro</span>
+                            <span class="skill-pill">QGIS</span>
+                            <span class="skill-pill">SAR Remote Sensing</span>
+                            <span class="skill-pill">GeoPandas &amp; Shapely</span>
+                            <span class="skill-pill">Coordinate Transformations</span>
+                            <span class="skill-pill">Raster &amp; Vector Processing</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon"
+                                style="background: rgba(168, 85, 247, 0.1); color: #c084fc;">🧠</div>
+                            <h3 class="skill-category-title">AI &amp; Machine Learning</h3>
+                        </div>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill"
+                                style="border-color: rgba(168, 85, 247, 0.3); color: #d8b4fe;">TensorFlow Lite</span>
+                            <span class="skill-pill">PyTorch</span>
+                            <span class="skill-pill">Computer Vision</span>
+                            <span class="skill-pill">Edge Inference</span>
+                            <span class="skill-pill">Scikit-Learn</span>
+                            <span class="skill-pill">Deep Learning</span>
+                            <span class="skill-pill">Spatial ML Modeling</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend, Cloud & Tools -->
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon"
+                                style="background: rgba(255, 255, 255, 0.05); color: #e2e8f0;">⚙️</div>
+                            <h3 class="skill-category-title">Backend &amp; DevOps</h3>
+                        </div>
+                        <div class="skills-pills-wrap">
+                            <span class="skill-pill">Python (FastAPI)</span>
+                            <span class="skill-pill">Docker Containers</span>
+                            <span class="skill-pill">RESTful APIs</span>
+                            <span class="skill-pill">Git / GitHub Actions CI/CD</span>
+                            <span class="skill-pill">App Store &amp; Play Store CI</span>
+                            <span class="skill-pill">Linux / Bash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Hire Me Section -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-card-box">
+                    <span class="section-tag" style="color: var(--geo-primary);">Available for Opportunities</span>
+                    <h2 class="section-title">Let's Build Something Exceptional</h2>
+                    <p class="section-description" style="max-width: 600px; margin: 0 auto;">
+                        Open for full-time senior engineering roles, high-impact contract projects, or technical
+                        advisory in Mobile &amp; Geospatial AI systems.
+                    </p>
+
+                    <!-- Interactive Channels with Copy Buttons -->
+                    <div class="contact-channels">
+                        <button class="copy-contact-btn" data-copy="adedejisomoye1@gmail.com" data-label="Email">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span>adedejisomoye1@gmail.com</span>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);">(Copy)</span>
+                        </button>
+
+                        <button class="copy-contact-btn" data-copy="+2348034036018" data-label="Phone Number">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            <span>+234-803-403-6018</span>
+                            <span style="font-size: 0.75rem; color: var(--text-muted);">(Copy)</span>
+                        </button>
+                    </div>
+
+                    <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+                        <a href="mailto:adedejisomoye1@gmail.com?subject=Inquiry%20from%20Portfolio%20Website"
+                            class="btn btn-primary">
+                            <span>Send Email Directly</span>
+                            <span>→</span>
+                        </a>
+                        <a href="https://github.com/chris-netizen" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary">
+                            <span>GitHub Profile</span>
+                        </a>
+                    </div>
+
+                    <div
+                        style="margin-top: 36px; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--text-muted); font-size: 0.88rem;">
+                        <span>📍 Abeokuta / Lagos, Nigeria</span>
+                        <span>•</span>
+                        <span>Available Globally (Remote &amp; Relocation)</span>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
-    <!-- Detail Views -->
-    <div id="mobile-portfolio" class="portfolio-view mobile-theme hidden">
-        <button class="btn-close" id="closeMobile">×</button>
+    <!-- Footer -->
+    <footer class="footer">
         <div class="container">
-            <header class="section-header">
-                <h2 style="color: var(--mobile-primary)">Mobile Developer</h2>
-                <div class="contact-bar">
-                    <span>Somoye Christopher Adedeji</span>
-                    <span>Abeokuta, Ogun State</span>
-                    <span>+234-803-403-6018</span>
-                    <span>adedejisomoye1@gmail.com</span>
-                    <span><a href="https://github.com/chris-netizen">GitHub</a></span>
+            <div class="footer-content">
+                <div class="footer-text">
+                    &copy; 2026 <strong>Christopher Somoye</strong>. Designed &amp; Engineered with modern standards.
                 </div>
-                <br>
-                <p>Flutter Engineer with 4 years of experience delivering robust cross-platform solutions for IOS and
-                    Android. Proven track record of optimizing app performance and implementing offline-first
-                    architectures that drive user retention. Proficient in deploying custom ML models and integrating
-                    RESTful APIs within scalable, production-grade codebases.</p>
-            </header>
-
-            <section>
-                <h3>Technical Skills</h3>
-                <div class="skills-grid">
-                    <div class="skill-item">Dart (Advanced)</div>
-                    <div class="skill-item">Flutter</div>
-                    <div class="skill-item">Clean Architecture</div>
-                    <div class="skill-item">Riverpod/Bloc/GetX</div>
-                    <div class="skill-item">Firebase</div>
-                    <div class="skill-item">Python</div>
-                    <div class="skill-item">CI/CD</div>
-                    <div class="skill-item">SQLite</div>
+                <div class="footer-socials">
+                    <a href="https://github.com/chris-netizen" target="_blank" rel="noopener noreferrer"
+                        class="btn-icon" title="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                    </a>
+                    <button class="back-to-top" id="backToTopBtn" title="Back to top" aria-label="Back to top">
+                        ↑
+                    </button>
                 </div>
-            </section>
+            </div>
+        </div>
+    </footer>
 
-            <section>
-                <h3>Experience</h3>
-                <div class="experience-list">
-                    <div class="experience-item" style="border-left-color: var(--mobile-primary)">
-                        <h3>Mobile Developer (Remote)</h3>
-                        <span class="company">Acceede | Lagos, Nigeria</span>
-                        <span class="date">March 2024 – Present</span>
-                        <ul>
-                            <li>Developed and launched a cross-platform school management app system (Teacher & Parent
-                                apps) on Google Play & App Store using Flutter/MVVM, streamlining admin processes by
-                                30%.</li>
-                            <li>Optimized performance with GetX and Dio, reducing crashes by 75% and load times by 40%.
-                            </li>
-                            <li>Integrated secure payment gateways achieving 99.9% transaction success rates.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item" style="border-left-color: var(--mobile-primary)">
-                        <h3>Mobile Dev & ML Engineer</h3>
-                        <span class="company">Skrind | Remote</span>
-                        <span class="date">February 2024 – January 2025</span>
-                        <ul>
-                            <li>Built a medical diagnostics app with Flutter & Bloc, incorporating a computer vision
-                                system (90% accuracy).</li>
-                            <li>Designed scalable FastAPI & Docker backend for secure medical data handling.</li>
-                            <li>Ensured offline functionality for reliability in low-connectivity areas.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item" style="border-left-color: var(--mobile-primary)">
-                        <h3>GIS Analyst & Developer</h3>
-                        <span class="company">ENGIS | Enugu, Nigeria</span>
-                        <span class="date">September 2024 – December 2024</span>
-                        <ul>
-                            <li>Developed 'Datum Converter' (Flutter) to automate coordinate conversion, eliminating
-                                manual errors.</li>
-                            <li>Spearheaded digitization of state-wide survey plans into PostGIS (PostgreSQL).</li>
-                            <li>Performed QA on survey data using ArcGIS Pro and satellite imagery.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item" style="border-left-color: var(--mobile-primary)">
-                        <h3>Mobile Developer</h3>
-                        <span class="company">Milsat Technologies LTD | Abuja</span>
-                        <span class="date">July 2023 – August 2024</span>
-                        <ul>
-                            <li>Led development of geospatial apps (LOCI, VCN), driving 50% revenue increase.</li>
-                            <li>Improved census data collection accuracy by 40%.</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-
-            <section>
-                <h3>Featured Projects</h3>
-                <div class="project-grid">
-                    <!-- Soole -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/mobile_soole_01.jpg" alt="Soole Home" class="gallery-img">
-                            <img src="assets/images/mobile_soole_02.jpg" alt="Ride Review" class="gallery-img">
-                            <img src="assets/images/mobile_soole_03.jpg" alt="Tracking" class="gallery-img">
-                            <img src="assets/images/mobile_soole_04.jpg" alt="Route" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Soole: Car Pooling Platform</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox</span>
-                                <span class="tag">Real-time</span>
-                            </div>
-                            <p><strong>Ride-Sharing & Navigation.</strong> A comprehensive car pooling application
-                                allowing users to offer and find rides. Features real-time tracking, wallet integration,
-                                and route optimization. Developed for Soole (Aug 2025 - Jan 2026).</p>
-                            <a href="https://drive.google.com/drive/folders/1zAkAOariN59Vz9ICpu6Y1cKxQY9SAYdm?usp=sharing"
-                                class="btn btn-mobile" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- Devotional App -->
-                    <article class="project-card">
-                        <img src="assets/images/mobile_devotional_01.png" alt="Devotional App" class="project-img"
-                            style="object-position: top;">
-                        <div class="project-content">
-                            <h3>Devotional App</h3>
-                            <div class="tags">
-                                <span class="tag">Provider</span>
-                                <span class="tag">SQLite</span>
-                                <span class="tag">TTS</span>
-                            </div>
-                            <p>Feature-rich app with 4 Bible versions, text-to-speech, and journaling. Prioritizing
-                                accessibility.</p>
-                            <a href="https://play.google.com/store/apps/details?id=com.methodist.youthmind"
-                                class="btn btn-mobile" target="_blank"
-                                style="margin-top: 10px; text-align: center;">View on Play Store</a>
-                        </div>
-                    </article>
-
-                    <!-- Datum Converter -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/mobile_datum_01.jpg" alt="Datum Converter Input"
-                                class="gallery-img">
-                            <img src="assets/images/mobile_datum_02.jpg" alt="Datum Converter Result"
-                                class="gallery-img">
-                            <img src="assets/images/mobile_datum_03.jpg" alt="Datum Converter Settings"
-                                class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Datum Converter</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Coordinate Systems</span>
-                                <span class="tag">Offline</span>
-                            </div>
-                            <p><strong>Automated Spatial Utilities.</strong> An internal tool built to automate
-                                coordinate conversion between Local and Minna datums. It streamlined operations for the
-                                survey department.</p>
-                            <a href="https://drive.google.com/drive/folders/1P6Rt4p-xiBJGTcFwFuqAHoeY9zww61gY?usp=sharing"
-                                class="btn btn-mobile" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- Personal Data Collector -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/geo_loci_01.jpg" alt="Splash Screen" class="gallery-img">
-                            <img src="assets/images/geo_loci_02.jpg" alt="Map View" class="gallery-img">
-                            <img src="assets/images/geo_loci_03.jpg" alt="Import Project" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Field-Ready Data Collector</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox</span>
-                                <span class="tag">Offline-First</span>
-                            </div>
-                            <p><strong>collaborative Personal Project.</strong> A robust geospatial collection tool
-                                enforcing 5-meter GPS accuracy validation. Features complete offline data storage with
-                                synchronization capabilities for field operations in remote areas.</p>
-                            <a href="https://drive.google.com/drive/folders/1mbxVO9dw2nKrnTkZL_TmGWTYeBr4wYvm?usp=sharing"
-                                class="btn btn-geo" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- LOCI -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/loci_milsat_01.png" alt="LOCI Splash" class="gallery-img">
-                            <img src="assets/images/loci_milsat_02.png" alt="LOCI Intelligence" class="gallery-img">
-                            <img src="assets/images/loci_milsat_03.png" alt="LOCI Query" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>LOCI: Location Intelligence</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox GL</span>
-                                <span class="tag">PostGIS</span>
-                            </div>
-                            <p><strong>Revolutionizing data collection in unmapped regions.</strong> We replaced
-                                paper-based census methods with a spatially-aware mobile system, improving location
-                                accuracy by 40% using constrained validation logic and offline-first data
-                                synchronization.</p>
-                            <a href="https://play.google.com/store/apps/details?id=com.milsat.loci&pcampaignid=web_share"
-                                class="btn btn-mobile" target="_blank"
-                                style="margin-top: 10px; text-align: center;">View on Play Store</a>
-                        </div>
-                    </article>
-
-                    <!-- Skrind -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/mobile_skrind_01.png" alt="Skrind Home" class="gallery-img">
-                            <img src="assets/images/mobile_skrind_02.png" alt="Knowledge Center" class="gallery-img">
-                            <img src="assets/images/mobile_skrind_03.png" alt="Testing Guide" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Skrind: Edge AI Diagnostics</h3>
-                            <div class="tags">
-                                <span class="tag">TensorFlow Lite</span>
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Computer Vision</span>
-                            </div>
-                            <p><strong>Integrating AI at the edge.</strong> A medical diagnostic tool utilizing
-                                on-device computer vision models to detecting health conditions with 90% accuracy.
-                                Optimized for low-latency performance without relying on cloud connectivity.</p>
-                            <a href="https://play.google.com/store/apps/details?id=com.project.skrind&pcampaignid=web_share"
-                                class="btn btn-mobile" target="_blank"
-                                style="margin-top: 10px; text-align: center;">View on Play Store</a>
-                        </div>
-                    </article>
-
-                </div>
-            </section>
+    <!-- Screenshot Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <div class="lightbox-dialog">
+            <div class="lightbox-header">
+                <span class="lightbox-title" id="lightboxTitle">Project Screenshots</span>
+                <button class="lightbox-close-btn" id="lightboxClose" aria-label="Close dialog">✕</button>
+            </div>
+            <div class="lightbox-body">
+                <button class="lightbox-nav-btn lightbox-nav-prev" id="lightboxPrev"
+                    aria-label="Previous screenshot">‹</button>
+                <img src="" alt="Project Screenshot Preview" class="lightbox-image" id="lightboxImg">
+                <button class="lightbox-nav-btn lightbox-nav-next" id="lightboxNext"
+                    aria-label="Next screenshot">›</button>
+            </div>
+            <div class="lightbox-footer">
+                <span id="lightboxCounter">1 of 1</span>
+                <span>Use keyboard arrows or swipe</span>
+            </div>
         </div>
     </div>
 
-    <div id="geo-portfolio" class="portfolio-view geo-theme hidden">
-        <button class="btn-close" id="closeGeo">×</button>
-        <div class="container">
-            <header class="section-header">
-                <h2 style="color: var(--geo-primary)">Geospatial AI Engineer</h2>
-                <div class="contact-bar">
-                    <span>Geospatial Data Analysis</span>
-                    <span>Remote Sensing</span>
-                    <span>Machine Learning</span>
-                </div>
-                <br>
-                <p>Results-driven Geospatial AI Engineer with a B.Tech in Remote Sensing and GIS (GPA 4.25/5.00).
-                    Expertise in Deep Learning, machine learning, flood mapping (SAR), and AI-driven health diagnostics.
-                    Passionate
-                    about advancing
-                    Geospatial AI to solve real-world problems.</p>
-            </header>
-
-            <section>
-                <h3>Technical Skills</h3>
-                <div class="skills-grid">
-                    <div class="skill-item">Python (Advanced)</div>
-                    <div class="skill-item">Google Earth Engine</div>
-                    <div class="skill-item">TensorFlow/PyTorch</div>
-                    <div class="skill-item">ArcGIS/QGIS</div>
-                    <div class="skill-item">GeoPandas/Shapely</div>
-                    <div class="skill-item">PostGIS</div>
-                    <div class="skill-item">Remote Sensing (SAR)</div>
-                    <div class="skill-item">FastAPI/Docker</div>
-                </div>
-            </section>
-
-            <section>
-                <h3>Experience</h3>
-                <div class="experience-list">
-                    <div class="experience-item" style="border-left-color: var(--geo-primary)">
-                        <h3>GIS Analyst & Developer</h3>
-                        <span class="company">ENGIS | Enugu, Nigeria</span>
-                        <span class="date">September 2025 – December 2025</span>
-                        <ul>
-                            <li>Spearheaded the digitization and migration of state-wide survey plans into a central
-                                PostGIS database.</li>
-                            <li>Managed complex spatial data pipelines and executed SQL queries to structure raw survey
-                                data.</li>
-                            <li>Developed an internal mobile application using Flutter to automate coordinate
-                                conversion.</li>
-                            <li>Performed rigorous Quality Assurance (QA) on survey data using ArcGIS Pro.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item" style="border-left-color: var(--geo-primary)">
-                        <h3>Geospatial Mobile Developer</h3>
-                        <span class="company">Milsat Technologies LTD | Abuja</span>
-                        <span class="date">July 2023 – August 2024</span>
-                        <ul>
-                            <li>Maintained Veterinary Council of Nigeria’s mobile app, enabling location-based tracking
-                                of doctors.</li>
-                            <li>Integrated geospatial features for mapping/tracking to improve operational efficiency.
-                            </li>
-                            <li>Contributed to robust geospatial database initiatives.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-item" style="border-left-color: var(--geo-primary)">
-                        <h3>Machine Learning Tutor</h3>
-                        <span class="company">Developers Students Club | Ondo</span>
-                        <span class="date">March 2020 – December 2021</span>
-                        <ul>
-                            <li>Designed ML curriculum achieving 85% student satisfaction.</li>
-                            <li>Ranked top 15% in Zindi Africa Machine Learning competitions (terrain analysis, image
-                                classification, etc).</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-
-            <section>
-                <h3>Featured Projects</h3>
-                <div class="project-grid">
-                    <!-- Project: Soole (Added) -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/mobile_soole_01.jpg" alt="Soole Home" class="gallery-img">
-                            <img src="assets/images/mobile_soole_02.jpg" alt="Ride Review" class="gallery-img">
-                            <img src="assets/images/mobile_soole_03.jpg" alt="Tracking" class="gallery-img">
-                            <img src="assets/images/mobile_soole_04.jpg" alt="Route" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Soole: Car Pooling Platform</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox</span>
-                                <span class="tag">Real-time</span>
-                            </div>
-                            <p><strong>Ride-Sharing & Navigation.</strong> A comprehensive car pooling application
-                                allowing users to offer and find rides. Features real-time tracking, wallet integration,
-                                and route optimization. Developed for Soole (Aug 2025 - Jan 2026).</p>
-                            <a href="https://drive.google.com/drive/folders/1zAkAOariN59Vz9ICpu6Y1cKxQY9SAYdm?usp=sharing"
-                                class="btn btn-geo" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 1: Personal Data Collector -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/geo_loci_01.jpg" alt="Splash Screen" class="gallery-img">
-                            <img src="assets/images/geo_loci_02.jpg" alt="Map View" class="gallery-img">
-                            <img src="assets/images/geo_loci_03.jpg" alt="Import Project" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Field-Ready Data Collector</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox</span>
-                                <span class="tag">Offline-First</span>
-                            </div>
-                            <p><strong>collaborative Personal Project.</strong> A robust geospatial collection tool
-                                enforcing 5-meter GPS accuracy validation. Features complete offline data storage with
-                                synchronization capabilities for field operations in remote areas.</p>
-                            <a href="https://drive.google.com/drive/folders/1mbxVO9dw2nKrnTkZL_TmGWTYeBr4wYvm?usp=sharing"
-                                class="btn btn-geo" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- ENGIS Digitization -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/geo_engis_01.jpg" alt="PostGIS Schema" class="gallery-img">
-                            <img src="assets/images/geo_engis_02.jpg" alt="Data Table" class="gallery-img">
-                            <img src="assets/images/geo_engis_03.jpg" alt="ArcGIS QA" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>State-wide Survey Digitization</h3>
-                            <div class="tags">
-                                <span class="tag">PostGIS</span>
-                                <span class="tag">ArcGIS Pro</span>
-                                <span class="tag">SQL</span>
-                            </div>
-                            <p><strong>Enterprise Spatial Data Infrastructure.</strong> Spearheaded the migration of
-                                paper survey plans into a central PostGIS database. Managed complex spatial pipelines
-                                and validated data integrity using satellite imagery at ENGIS.</p>
-                        </div>
-                    </article>
-
-                    <!-- Datum Converter -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/mobile_datum_01.jpg" alt="Datum Converter Input"
-                                class="gallery-img">
-                            <img src="assets/images/mobile_datum_02.jpg" alt="Datum Converter Result"
-                                class="gallery-img">
-                            <img src="assets/images/mobile_datum_03.jpg" alt="Datum Converter Settings"
-                                class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>Datum Converter</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Coordinate Systems</span>
-                                <span class="tag">Offline</span>
-                            </div>
-                            <p><strong>Automated Spatial Utilities.</strong> An internal mobile tool built to automate
-                                coordinate conversion between Local and Minna datums, streamlining operations for the
-                                ENGIS survey department.</p>
-                            <a href="https://drive.google.com/drive/folders/1P6Rt4p-xiBJGTcFwFuqAHoeY9zww61gY?usp=sharing"
-                                class="btn btn-geo" target="_blank"
-                                style="margin-top: 10px; text-align: center;">Download APK</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 2: LOCI -->
-                    <article class="project-card">
-                        <div class="project-gallery">
-                            <img src="assets/images/loci_milsat_01.png" alt="LOCI Splash" class="gallery-img">
-                            <img src="assets/images/loci_milsat_02.png" alt="LOCI Intelligence" class="gallery-img">
-                            <img src="assets/images/loci_milsat_03.png" alt="LOCI Query" class="gallery-img">
-                        </div>
-                        <div class="project-content">
-                            <h3>LOCI: Location Intelligence</h3>
-                            <div class="tags">
-                                <span class="tag">Flutter</span>
-                                <span class="tag">Mapbox GL</span>
-                                <span class="tag">PostGIS</span>
-                            </div>
-                            <p><strong>Revolutionizing data collection in unmapped regions.</strong> We replaced
-                                paper-based census methods with a spatially-aware mobile system, improving location
-                                accuracy by 40% using constrained validation logic and offline-first data
-                                synchronization.</p>
-                            <a href="https://play.google.com/store/apps/details?id=com.milsat.loci&pcampaignid=web_share"
-                                class="btn btn-geo" target="_blank" style="margin-top: 10px; text-align: center;">View
-                                on Play Store</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 4: DIPS Replica -->
-                    <article class="project-card">
-                        <img src="assets/images/geo_dips_stereonet.png" alt="DIPS Replica GUI" class="project-img"
-                            style="object-position: top;">
-                        <div class="project-content">
-                            <h3>Desktop Geological Analysis</h3>
-                            <div class="tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">PyQt</span>
-                                <span class="tag">Matplotlib</span>
-                            </div>
-                            <p><strong>Stereonet Projection & Fault Analysis.</strong> A replica of the
-                                industry-standard DIPS software, built to perform detailed kinematic slope analysis and
-                                visualize planar/wedge failures using Python and PyQt.</p>
-                            <a href="https://drive.google.com/drive/folders/17xVTExhNlpoAX4qWqp8q9_wi-eVRc_dT?usp=sharing"
-                                class="btn btn-geo" target="_blank">Download Demo (.exe)</a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section>
-                <h3>Education</h3>
-                <div class="experience-list">
-                    <div class="experience-item" style="border-left-color: var(--geo-primary)">
-                        <h3>B.Tech in Remote Sensing and Geospatial Information System</h3>
-                        <span class="company">Federal University of Technology Akure</span>
-                        <span class="date">Jan 2018 – April 2024 | GPA: 4.25 / 5.00</span>
-                        <ul>
-                            <li>Relevant Coursework: Digital Image Processing, Satellite Remote Sensing, Python
-                                Programming, Structural Geology.</li>
-                            <li>First Place, DITCH PLASTIC HACKATHON (Geospatial AI for waste mapping).</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-        </div>
+    <!-- Toast Notification -->
+    <div class="toast-notice" id="toastNotice">
+        <span id="toastText">✓ Copied to clipboard!</span>
     </div>
 
+    <!-- Scripts -->
     <script src="scripts/main.js"></script>
 </body>
 
