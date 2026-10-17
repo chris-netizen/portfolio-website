@@ -2,7 +2,8 @@
    Christopher Somoye Portfolio - Core Variables, Design System & Reset
    ========================================================================== */
 
-:root {
+:root,
+[data-theme="cyber"] {
   /* Surface & Background Colors */
   --bg-deep: #07090e;
   --bg-canvas: #0b0f19;
@@ -11,7 +12,7 @@
   --bg-surface-hover: #1e293b;
 
   /* Glassmorphism Tokens */
-  --glass-bg: rgba(17, 24, 39, 0.65);
+  --glass-bg: rgba(17, 24, 39, 0.72);
   --glass-bg-subtle: rgba(255, 255, 255, 0.03);
   --glass-border: rgba(255, 255, 255, 0.08);
   --glass-border-focus: rgba(255, 255, 255, 0.18);
@@ -42,6 +43,9 @@
   --accent-dual-gradient: linear-gradient(135deg, #38bdf8 0%, #10b981 100%);
   --accent-dual-glow: 0 0 35px rgba(56, 189, 248, 0.25);
 
+  /* Spotlight glow color */
+  --spotlight-color: rgba(56, 189, 248, 0.12);
+
   /* Borders & Shadows */
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -55,6 +59,116 @@
   --transition-fast: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Theme 2: Geospatial Emerald (Deep Forest Obsidian & Radiant Jade) */
+[data-theme="emerald"] {
+  --bg-deep: #04110c;
+  --bg-canvas: #071913;
+  --bg-surface: #0c261e;
+  --bg-surface-elevated: #113429;
+  --bg-surface-hover: #184235;
+
+  --glass-bg: rgba(12, 38, 30, 0.75);
+  --glass-bg-subtle: rgba(52, 211, 153, 0.04);
+  --glass-border: rgba(52, 211, 153, 0.12);
+  --glass-border-focus: rgba(52, 211, 153, 0.28);
+
+  --text-primary: #ecfdf5;
+  --text-secondary: #a7f3d0;
+  --text-muted: #6ee7b7;
+  --text-faint: #34d399;
+
+  --mobile-primary: #34d399;
+  --mobile-secondary: #059669;
+  --mobile-glow: rgba(52, 211, 153, 0.4);
+  --mobile-gradient: linear-gradient(135deg, #6ee7b7 0%, #059669 100%);
+  --mobile-bg-tint: rgba(52, 211, 153, 0.1);
+
+  --geo-primary: #10b981;
+  --geo-secondary: #047857;
+  --geo-glow: rgba(16, 185, 129, 0.4);
+  --geo-gradient: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  --geo-bg-tint: rgba(16, 185, 129, 0.12);
+
+  --accent-dual-gradient: linear-gradient(135deg, #6ee7b7 0%, #059669 100%);
+  --accent-dual-glow: 0 0 35px rgba(52, 211, 153, 0.3);
+  --spotlight-color: rgba(52, 211, 153, 0.14);
+}
+
+/* Theme 3: Cosmic Violet (Royal Obsidian & Electric Purple / Pink) */
+[data-theme="violet"] {
+  --bg-deep: #090714;
+  --bg-canvas: #100d23;
+  --bg-surface: #181335;
+  --bg-surface-elevated: #221c47;
+  --bg-surface-hover: #2e265c;
+
+  --glass-bg: rgba(24, 19, 53, 0.75);
+  --glass-bg-subtle: rgba(192, 132, 252, 0.04);
+  --glass-border: rgba(192, 132, 252, 0.12);
+  --glass-border-focus: rgba(192, 132, 252, 0.28);
+
+  --text-primary: #faf5ff;
+  --text-secondary: #e9d5ff;
+  --text-muted: #c084fc;
+  --text-faint: #9333ea;
+
+  --mobile-primary: #c084fc;
+  --mobile-secondary: #ec4899;
+  --mobile-glow: rgba(192, 132, 252, 0.4);
+  --mobile-gradient: linear-gradient(135deg, #c084fc 0%, #ec4899 100%);
+  --mobile-bg-tint: rgba(192, 132, 252, 0.1);
+
+  --geo-primary: #f472b6;
+  --geo-secondary: #db2777;
+  --geo-glow: rgba(244, 114, 182, 0.4);
+  --geo-gradient: linear-gradient(135deg, #f472b6 0%, #a855f7 100%);
+  --geo-bg-tint: rgba(244, 114, 182, 0.1);
+
+  --accent-dual-gradient: linear-gradient(135deg, #c084fc 0%, #f472b6 100%);
+  --accent-dual-glow: 0 0 35px rgba(192, 132, 252, 0.35);
+  --spotlight-color: rgba(192, 132, 252, 0.14);
+}
+
+/* Theme 4: Studio Minimal (Crisp Swiss Modern Light Mode) */
+[data-theme="light"] {
+  --bg-deep: #f8fafc;
+  --bg-canvas: #f1f5f9;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-hover: #f1f5f9;
+
+  --glass-bg: rgba(255, 255, 255, 0.88);
+  --glass-bg-subtle: rgba(0, 0, 0, 0.02);
+  --glass-border: rgba(15, 23, 42, 0.1);
+  --glass-border-focus: rgba(15, 23, 42, 0.22);
+  --glass-blur: 16px;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+
+  --mobile-primary: #0284c7;
+  --mobile-secondary: #4f46e5;
+  --mobile-glow: rgba(2, 132, 199, 0.25);
+  --mobile-gradient: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+  --mobile-bg-tint: rgba(2, 132, 199, 0.08);
+
+  --geo-primary: #059669;
+  --geo-secondary: #047857;
+  --geo-glow: rgba(5, 150, 105, 0.25);
+  --geo-gradient: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+  --geo-bg-tint: rgba(5, 150, 105, 0.08);
+
+  --accent-dual-gradient: linear-gradient(135deg, #0284c7 0%, #059669 100%);
+  --accent-dual-glow: 0 0 30px rgba(2, 132, 199, 0.2);
+  --spotlight-color: rgba(2, 132, 199, 0.08);
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
 }
 
 /* Modern CSS Reset */

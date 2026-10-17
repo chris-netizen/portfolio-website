@@ -55,6 +55,7 @@
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#overview" class="nav-link">Overview</a></li>
                 <li><a href="#expertise" class="nav-link">Expertise</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
@@ -145,6 +146,89 @@
                 </div>
             </div>
         </header>
+
+        <!-- Bento Grid Overview & Momentum Section (Marco Cornacchia & William Bout Inspired) -->
+        <section class="bento-section" id="overview">
+            <div class="container">
+                <div class="bento-grid">
+                    <!-- Bento Card 1: Current Momentum & Disaster AI (Span 8) -->
+                    <div class="bento-card bento-col-8">
+                        <span class="bento-tag">
+                            <span class="status-dot"></span> Current Engineering Focus &bull; 2026
+                        </span>
+                        <h2 class="bento-title">FloodLens: Satellite SAR Flood Intelligence</h2>
+                        <p class="bento-desc">
+                            Building emergency disaster AI for <strong>Map&lt;&gt;kathon 2026</strong>. Cloud-penetrating Synthetic Aperture Radar (SAR) change detection pipeline ingesting Sentinel-1 constellation feeds to map inundated arterial roadways and isolated healthcare clinics in under 12 seconds.
+                        </p>
+                        <div class="bento-chips-wrap" style="margin-bottom: 20px;">
+                            <span class="tag-pill">Sentinel-1 SAR</span>
+                            <span class="tag-pill">Google Earth Engine</span>
+                            <span class="tag-pill">PostGIS</span>
+                            <span class="tag-pill">OpenStreetMap</span>
+                        </div>
+                        <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                            <button class="btn btn-sm btn-primary" data-casestudy="floodlens">
+                                <span>⚡ Read Deep-Dive Case Study</span>
+                            </button>
+                            <a href="https://floodlens.streamlit.app" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">
+                                <span>Live Web App ↗</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Bento Card 2: Real-time Location & Global Availability (Span 4) -->
+                    <div class="bento-card bento-col-4">
+                        <span class="bento-tag" style="color: var(--geo-primary);">
+                            🌍 Base of Operations
+                        </span>
+                        <h3 class="bento-title" style="font-size: 1.15rem;">Lagos &amp; Abeokuta, Nigeria</h3>
+                        <p class="bento-desc" style="font-size: 0.88rem;">
+                            Available globally for remote senior roles, high-impact contract engineering, and international relocation.
+                        </p>
+                        <div class="bento-radar-wrap">
+                            <div class="bento-radar-ping" title="Active GPS Ping: 6.5244° N, 3.3792° E"></div>
+                            <div>
+                                <div class="bento-clock-time" id="bentoClock">--:--:-- WAT</div>
+                                <div class="bento-clock-label">Local Time (GMT+1) &bull; Synchronized</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bento Card 3: Mobile Engineering Standards (Span 4) -->
+                    <div class="bento-card bento-col-4">
+                        <span class="bento-tag" style="color: var(--mobile-primary);">
+                            📱 Mobile Philosophy
+                        </span>
+                        <h3 class="bento-title" style="font-size: 1.15rem;">60 FPS &amp; Offline-First</h3>
+                        <p class="bento-desc" style="font-size: 0.88rem;">
+                            Clean Architecture and Riverpod/Bloc with local SQLite &amp; Isar persistence. Engineered for zero-connectivity field conditions and high-throughput real-time payment transactions.
+                        </p>
+                        <div style="margin-top: auto; display: flex; gap: 6px; flex-wrap: wrap;">
+                            <span class="skill-pill highlight-mobile">Riverpod</span>
+                            <span class="skill-pill highlight-mobile">Clean Architecture</span>
+                            <span class="skill-pill highlight-mobile">Mapbox Mobile</span>
+                        </div>
+                    </div>
+
+                    <!-- Bento Card 4: Interactive Stack Quick-Filter (Span 8) -->
+                    <div class="bento-card bento-col-8">
+                        <span class="bento-tag" style="color: var(--text-muted);">
+                            ⚡ Interactive Exploration
+                        </span>
+                        <h3 class="bento-title">Filter Production Portfolio by Tech Stack</h3>
+                        <p class="bento-desc" style="margin-bottom: 16px;">
+                            Click any technology below to instantly filter featured projects and explore their architecture:
+                        </p>
+                        <div class="bento-chips-wrap">
+                            <button class="bento-chip-btn" data-filter="mobile">📱 Flutter &amp; Dart (5)</button>
+                            <button class="bento-chip-btn" data-filter="geo">🌍 Geospatial &amp; PostGIS (6)</button>
+                            <button class="bento-chip-btn" data-filter="ai">🧠 Edge AI &amp; Vision (3)</button>
+                            <button class="bento-chip-btn" data-filter="all">✨ View All Projects (9)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- Expertise Section -->
         <section class="section" id="expertise">
@@ -289,15 +373,16 @@
                                 <span class="tag-pill">Sentinel-1 SAR</span>
                                 <span class="tag-pill">Google Earth Engine</span>
                                 <span class="tag-pill">OpenStreetMap</span>
-                                <span class="tag-pill">Postpass / SQL</span>
+                                <span class="tag-pill">PostGIS / SQL</span>
                                 <span class="tag-pill">Streamlit / Python</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="floodlens">⚡ Case Study</button>
+                                <a href="https://floodlens.streamlit.app" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Launch Live App ↗</a>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/geo_floodlens_01.png"]'
                                     data-gallery-title="FloodLens: Satellite SAR Flood &amp; Infrastructure Intelligence">Preview</button>
-                                <a href="https://floodlens.streamlit.app" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Launch Live App ↗</a>
                             </div>
                         </div>
                     </article>
@@ -326,17 +411,17 @@
                                 <span class="tag-pill">Digital Wallet</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="soole">⚡ Case Study</button>
+                                <a href="https://drive.google.com/drive/folders/1zAkAOariN59Vz9ICpu6Y1cKxQY9SAYdm?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mobile">Download APK</a>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/mobile_soole_01.jpg", "assets/images/mobile_soole_02.jpg", "assets/images/mobile_soole_03.jpg", "assets/images/mobile_soole_04.jpg"]'
                                     data-gallery-title="Soole: Car Pooling &amp; Ride Navigation">Screenshots</button>
-                                <a href="https://drive.google.com/drive/folders/1zAkAOariN59Vz9ICpu6Y1cKxQY9SAYdm?usp=sharing"
-                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mobile">Download
-                                    APK</a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Project 2: Skrind -->
+                    <!-- Project 3: Skrind -->
                     <article class="project-card" data-category="mobile ai">
                         <div class="project-thumbnail-wrapper"
                             data-gallery='["assets/images/mobile_skrind_01.png", "assets/images/mobile_skrind_02.png", "assets/images/mobile_skrind_03.png"]'
@@ -360,17 +445,17 @@
                                 <span class="tag-pill">FastAPI</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="skrind">⚡ Case Study</button>
+                                <a href="https://play.google.com/store/apps/details?id=com.project.skrind"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-mobile">Play Store ↗</a>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/mobile_skrind_01.png", "assets/images/mobile_skrind_02.png", "assets/images/mobile_skrind_03.png"]'
                                     data-gallery-title="Skrind: Edge AI Medical Diagnostics">Screenshots</button>
-                                <a href="https://play.google.com/store/apps/details?id=com.project.skrind"
-                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Play
-                                    Store</a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Project 3: LOCI -->
+                    <!-- Project 4: LOCI -->
                     <article class="project-card" data-category="mobile geo">
                         <div class="project-thumbnail-wrapper"
                             data-gallery='["assets/images/loci_milsat_01.png", "assets/images/loci_milsat_02.png", "assets/images/loci_milsat_03.png"]'
@@ -393,11 +478,12 @@
                                 <span class="tag-pill">Spatial QA</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="loci">⚡ Case Study</button>
+                                <a href="https://play.google.com/store/apps/details?id=com.milsat.loci" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Play Store ↗</a>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/loci_milsat_01.png", "assets/images/loci_milsat_02.png", "assets/images/loci_milsat_03.png"]'
                                     data-gallery-title="LOCI: Location Intelligence System">Screenshots</button>
-                                <a href="https://play.google.com/store/apps/details?id=com.milsat.loci" target="_blank"
-                                    rel="noopener noreferrer" class="btn btn-sm btn-geo">Play Store</a>
                             </div>
                         </div>
                     </article>
@@ -460,12 +546,12 @@
                                 <span class="tag-pill">Offline Engine</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="datum">⚡ Case Study</button>
+                                <a href="https://drive.google.com/drive/folders/1P6Rt4p-xiBJGTcFwFuqAHoeY9zww61gY?usp=sharing"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">Download APK</a>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/mobile_datum_01.jpg", "assets/images/mobile_datum_02.jpg", "assets/images/mobile_datum_03.jpg"]'
                                     data-gallery-title="Datum Converter: Spatial Coordinate Utility">Screenshots</button>
-                                <a href="https://drive.google.com/drive/folders/1P6Rt4p-xiBJGTcFwFuqAHoeY9zww61gY?usp=sharing"
-                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-geo">Download
-                                    APK</a>
                             </div>
                         </div>
                     </article>
@@ -494,6 +580,7 @@
                                 <span class="tag-pill">Cadastral QA</span>
                             </div>
                             <div class="project-actions">
+                                <button class="btn btn-sm btn-primary" data-casestudy="digitization">⚡ Case Study</button>
                                 <button class="btn btn-sm btn-secondary"
                                     data-gallery='["assets/images/geo_engis_01.jpg", "assets/images/geo_engis_02.jpg", "assets/images/geo_engis_03.jpg"]'
                                     data-gallery-title="State-Wide Survey Digitization &amp; Spatial QA">Inspect
@@ -885,6 +972,78 @@
             </div>
         </div>
     </footer>
+
+    <!-- Interactive Theme Customizer Floating Dock (Spencer Gabor Inspired) -->
+    <aside class="theme-dock" aria-label="Color Palette Switcher">
+        <span class="theme-dock-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a10 10 0 0 0 0 20z" fill="currentColor" />
+            </svg>
+            Theme
+        </span>
+        <div class="theme-swatches">
+            <button class="theme-swatch-btn active" data-set-theme="cyber" title="Cyber Neon (Default)"
+                aria-label="Cyber Neon theme" aria-pressed="true"></button>
+            <button class="theme-swatch-btn" data-set-theme="emerald" title="Geospatial Emerald"
+                aria-label="Geospatial Emerald theme" aria-pressed="false"></button>
+            <button class="theme-swatch-btn" data-set-theme="violet" title="Cosmic Violet"
+                aria-label="Cosmic Violet theme" aria-pressed="false"></button>
+            <button class="theme-swatch-btn" data-set-theme="light" title="Studio Minimal (Light Mode)"
+                aria-label="Studio Minimal Light Mode" aria-pressed="false"></button>
+        </div>
+    </aside>
+
+    <!-- Comprehensive Case Study Modal (Simon Pan & Bradley Ziffer Inspired) -->
+    <div class="case-study-modal" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="csTitle">
+        <div class="case-study-dialog">
+            <div class="case-study-header">
+                <div>
+                    <span class="case-study-badge" id="csBadge">Case Study</span>
+                    <h2 class="case-study-title" id="csTitle">Project Title</h2>
+                    <div class="case-study-subtitle" id="csSubtitle">Project Subtitle</div>
+                </div>
+                <button class="case-study-close-btn" id="csCloseBtn" aria-label="Close Case Study">✕</button>
+            </div>
+            <div class="case-study-body">
+                <!-- Highlighted Metric Cards -->
+                <div class="case-study-metrics" id="csMetrics"></div>
+
+                <!-- Challenge & Solution Breakdown -->
+                <div class="case-study-columns">
+                    <div class="cs-block">
+                        <h3 class="cs-block-title">
+                            <span>🎯</span> The Core Challenge
+                        </h3>
+                        <p class="cs-block-text" id="csChallenge"></p>
+                    </div>
+                    <div class="cs-block">
+                        <h3 class="cs-block-title">
+                            <span>⚙️</span> Engineering Architecture &amp; Solution
+                        </h3>
+                        <p class="cs-block-text" id="csSolution"></p>
+                    </div>
+                </div>
+
+                <!-- Measurable Impact -->
+                <div class="cs-block">
+                    <h3 class="cs-block-title">
+                        <span>📈</span> Measurable Outcomes &amp; Production Impact
+                    </h3>
+                    <p class="cs-block-text" id="csImpact"></p>
+                </div>
+
+                <!-- Visual Preview -->
+                <div class="case-study-preview-img-wrap">
+                    <img src="" alt="Case study screenshot preview" class="case-study-preview-img" id="csPreviewImg">
+                </div>
+            </div>
+            <div class="case-study-footer">
+                <div class="project-tags" id="csTags" style="margin-bottom: 0;"></div>
+                <div class="case-study-actions" id="csActions"></div>
+            </div>
+        </div>
+    </div>
 
     <!-- Screenshot Lightbox Modal -->
     <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
