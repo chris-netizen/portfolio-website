@@ -301,6 +301,9 @@ a:hover { color: var(--ink); }
 
 .work-item.is-hidden { display: none; }
 
+/* Nothing to show yet: keep the left rail empty rather than draw a placeholder. */
+.work-item.no-shot .work-body { grid-column: 2; }
+
 .shot {
   width: 100%;
   height: 190px;

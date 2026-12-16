@@ -37,6 +37,7 @@
             <ul class="topbar-nav" id="nav">
                 <li><a href="#work">Work</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#thesis">Thesis</a></li>
                 <li><a href="#tools">Tools</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -66,15 +67,17 @@
                     that maps a flood while it is still raining.
                 </p>
                 <p class="intro-lead">
-                    Right now I am at Acceede on a school management app that is live on both stores, and building
-                    FloodLens for Map&lt;&gt;kathon 2026. I studied remote sensing at FUTA, which is why half of this
-                    page is about satellites.
+                    Right now I am co-founding xySpace and building xyField there, and I lead the three apps at
+                    Acceede. FloodLens came out of the UseOSM Data Sprint. I studied remote sensing at FUTA, which is
+                    why half of this page is about satellites.
                 </p>
 
                 <p class="intro-links">
                     <a href="mailto:adedejisomoye1@gmail.com">adedejisomoye1@gmail.com</a>
                     <a href="https://github.com/chris-netizen" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="#work">Nine things I built</a>
+                    <a href="https://www.linkedin.com/in/christopher-somoye-273b45173" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                    <a href="#work">Twelve things I built</a>
                 </p>
             </div>
         </section>
@@ -88,13 +91,64 @@
                 </p>
 
                 <div class="filters" role="group" aria-label="Filter work by kind">
-                    <button class="filter" data-filter="all" aria-pressed="true">All 9</button>
-                    <button class="filter" data-filter="mobile" aria-pressed="false">Mobile 6</button>
-                    <button class="filter" data-filter="geo" aria-pressed="false">Geospatial 7</button>
-                    <button class="filter" data-filter="ai" aria-pressed="false">Machine learning 3</button>
+                    <button class="filter" data-filter="all" aria-pressed="true">All 12</button>
+                    <button class="filter" data-filter="mobile" aria-pressed="false">Mobile 8</button>
+                    <button class="filter" data-filter="geo" aria-pressed="false">Geospatial 10</button>
+                    <button class="filter" data-filter="ai" aria-pressed="false">Machine learning 4</button>
                 </div>
 
                 <ul class="work" id="workList">
+                    <li class="work-item" data-kind="mobile geo ai">
+                        <div class="shot"
+                            data-gallery='["assets/images/mobile_harvestguard_01.png", "assets/images/mobile_harvestguard_02.png", "assets/images/mobile_harvestguard_03.png", "assets/images/mobile_harvestguard_04.png", "assets/images/mobile_harvestguard_05.png", "assets/images/mobile_harvestguard_06.png"]'
+                            data-gallery-title="HarvestGuard">
+                            <img src="assets/images/mobile_harvestguard_01.png"
+                                alt="HarvestGuard showing the active plot detected and its boundary on satellite imagery"
+                                loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <h3>HarvestGuard</h3>
+                            <p class="work-year">Okomu Oil Palm Company, 2026</p>
+                            <p>
+                                A palm plantation has no network and no landmarks a form can lean on, so the app
+                                geofences 1,126 plot boundaries from GeoJSON and works out which plot a worker is
+                                standing in from GPS alone. An on-device TensorFlow Lite model counts fresh fruit
+                                bunches; map tiles and records stay on the handset and reconcile through Isar.
+                            </p>
+                            <p class="stack">Flutter, TensorFlow Lite, GeoJSON geofencing, offline map tiles, Isar</p>
+                            <p class="work-links">
+                                <button
+                                    data-gallery='["assets/images/mobile_harvestguard_01.png", "assets/images/mobile_harvestguard_02.png", "assets/images/mobile_harvestguard_03.png", "assets/images/mobile_harvestguard_04.png", "assets/images/mobile_harvestguard_05.png", "assets/images/mobile_harvestguard_06.png"]'
+                                    data-gallery-title="HarvestGuard">6 screens</button>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="work-item" data-kind="mobile geo">
+                        <div class="shot"
+                            data-gallery='["assets/images/mobile_xyfield_01.jpg", "assets/images/mobile_xyfield_02.jpg", "assets/images/mobile_xyfield_03.jpg", "assets/images/mobile_xyfield_04.jpg", "assets/images/mobile_xyfield_05.jpg", "assets/images/mobile_xyfield_06.jpg"]'
+                            data-gallery-title="xyField">
+                            <img src="assets/images/mobile_xyfield_01.jpg"
+                                alt="xyField capturing a geo point inside a bounding area, with the live coordinate and accuracy"
+                                loading="lazy">
+                        </div>
+                        <div class="work-body">
+                            <h3>xyField</h3>
+                            <p class="work-year">xySpace, in internal testing</p>
+                            <p>
+                                Field mapping for places with no reliable connection. GeoJSON layers render offline,
+                                and the dynamic forms validate strictly at entry, so broken geometry and half-filled
+                                records never reach the sync queue in the first place. SQLite underneath.
+                            </p>
+                            <p class="stack">Flutter, SQLite, offline GeoJSON rendering, validated dynamic forms</p>
+                            <p class="work-links">
+                                <button
+                                    data-gallery='["assets/images/mobile_xyfield_01.jpg", "assets/images/mobile_xyfield_02.jpg", "assets/images/mobile_xyfield_03.jpg", "assets/images/mobile_xyfield_04.jpg", "assets/images/mobile_xyfield_05.jpg", "assets/images/mobile_xyfield_06.jpg"]'
+                                    data-gallery-title="xyField">6 screens</button>
+                            </p>
+                        </div>
+                    </li>
+
                     <li class="work-item" data-kind="geo ai">
                         <div class="shot" data-gallery='["assets/images/geo_floodlens_01.png"]'
                             data-gallery-title="FloodLens">
@@ -104,7 +158,7 @@
                         </div>
                         <div class="work-body">
                             <h3>FloodLens</h3>
-                            <p class="work-year">Map&lt;&gt;kathon 2026, in progress</p>
+                            <p class="work-year">UseOSM Data Sprint, 2026, open source</p>
                             <p>
                                 Optical satellites are blind during the storm that causes the flood, so this works from
                                 Sentinel-1 radar instead, which sees through cloud. It thresholds backscatter in Earth
@@ -116,6 +170,8 @@
                                 <button data-case="floodlens">Case study</button>
                                 <a href="https://floodlens.streamlit.app" target="_blank"
                                     rel="noopener noreferrer">Live app</a>
+                                <a href="https://github.com/chris-netizen/floodlens" target="_blank"
+                                    rel="noopener noreferrer">Source</a>
                             </p>
                         </div>
                     </li>
@@ -131,10 +187,10 @@
                             <h3>Skrind</h3>
                             <p class="work-year">Skrind, on Google Play</p>
                             <p>
-                                A diagnostic screening app where the vision model runs on the handset, because the
-                                clinics using it cannot upload an image and wait. Quantised TensorFlow Lite for
-                                inference, an encrypted local patient store, and background sync to a FastAPI service
-                                whenever a connection appears. 90% accuracy in testing, under 300 ms per inference.
+                                Reads any rapid diagnostic test kit on the handset, because the clinics using it
+                                cannot upload an image and wait. Quantised TensorFlow Lite for inference, an
+                                encrypted local patient store, and background sync to a FastAPI service whenever a
+                                connection appears. 91% accuracy in testing, under 300 ms per inference.
                             </p>
                             <p class="stack">Flutter, Bloc, TensorFlow Lite, SQLCipher, FastAPI, Docker</p>
                             <p class="work-links">
@@ -159,12 +215,12 @@
                             <h3>LOCI</h3>
                             <p class="work-year">Milsat Technologies, on Google Play</p>
                             <p>
-                                Census and asset mapping for field crews. Geometry snapping and PostGIS topology checks
-                                run while the surveyor is still standing on the boundary, which is the only moment an
-                                overlapping parcel is cheap to fix. Capture accuracy improved 40% in previously
-                                unmapped sectors.
+                                Census and asset mapping for field crews. I co-built the front end: Mapbox and Google
+                                Maps rendering, geometry snapping, and validation that runs while the surveyor is
+                                still standing on the boundary, which is the only moment an overlapping parcel is
+                                cheap to fix.
                             </p>
-                            <p class="stack">Flutter, Mapbox GL, PostGIS, offline sync, topology validation</p>
+                            <p class="stack">Flutter, Mapbox GL, Google Maps, PostGIS, offline sync</p>
                             <p class="work-links">
                                 <button data-case="loci">Case study</button>
                                 <a href="https://play.google.com/store/apps/details?id=com.milsat.loci" target="_blank"
@@ -269,18 +325,33 @@
                             <h3>Cadastral digitisation</h3>
                             <p class="work-year">ENGIS, Enugu State</p>
                             <p>
-                                The state land archive was paper in cabinets, so a title search took weeks and nothing
-                                stopped the same parcel being allocated twice. QGIS wired straight to a central PostGIS
-                                database, with boundaries checked for topology and verified against high-resolution
-                                imagery in ArcGIS Pro.
+                                In a two-person technical team I owned the cadastral pipeline for the state land
+                                allocation platform: raw CAD survey plans in DWG at one end, PostGIS at the other,
+                                with topology and imagery checks in ArcGIS Pro along the way. What it replaced was
+                                paper in cabinets, where a title search took weeks and nothing stopped the same parcel
+                                being allocated twice.
                             </p>
-                            <p class="stack">PostGIS, PostgreSQL, QGIS, ArcGIS Pro, georeferencing, cadastral QA</p>
+                            <p class="stack">DWG and CAD import, PostGIS, PostgreSQL, QGIS, ArcGIS Pro, cadastral QA</p>
                             <p class="work-links">
                                 <button data-case="digitization">Case study</button>
                                 <button
                                     data-gallery='["assets/images/geo_engis_01.jpg", "assets/images/geo_engis_02.jpg", "assets/images/geo_engis_03.jpg"]'
                                     data-gallery-title="Cadastral digitisation at ENGIS">3 screens</button>
                             </p>
+                        </div>
+                    </li>
+
+                    <li class="work-item no-shot" data-kind="geo">
+                        <div class="work-body">
+                            <h3>Certificate of Occupancy extraction</h3>
+                            <p class="work-year">ENGIS, Enugu State</p>
+                            <p>
+                                Thirty-two thousand scanned land title PDFs, none of them structured. A Python
+                                pipeline reads them with PyMuPDF and Tesseract and reconciles names and plot
+                                references with fuzzy matching, wrapped in a PySide6 desktop app so registry staff can
+                                run it without going near a terminal.
+                            </p>
+                            <p class="stack">Python, PyMuPDF, Tesseract OCR, RapidFuzz, PySide6</p>
                         </div>
                     </li>
 
@@ -344,105 +415,167 @@
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>Mobile Developer, Flutter</h3>
-                                <p class="role-where">Acceede, Lagos, remote</p>
+                                <h3>Co-Founder and Geospatial Mobile Developer</h3>
+                                <p class="role-where">xySpace, Lagos</p>
                             </div>
-                            <p class="role-dates">March 2024 to present</p>
+                            <p class="role-dates">August 2026 to present</p>
                         </div>
                         <ul>
-                            <li>Built the teacher and parent apps for a school management system, both live on Google
-                                Play and the App Store, on Flutter with MVVM.</li>
-                            <li>Cut the crash rate 75% and cold start 40% by reworking the networking and state layers
-                                and fixing what the crash logs actually pointed at.</li>
-                            <li>Integrated the payment gateways; transaction completion runs at 99.9%.</li>
+                            <li>Architected xyField, a Flutter field mapping app with an offline-first SQLite sync
+                                engine for low-connectivity areas. In internal testing.</li>
+                            <li>Built offline GeoJSON layer rendering and strictly validated dynamic forms, so bad
+                                field data is caught at entry rather than at import.</li>
                         </ul>
                     </li>
 
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>GIS Analyst and Developer</h3>
-                                <p class="role-where">ENGIS, Enugu</p>
+                                <h3>Lead Mobile Engineer</h3>
+                                <p class="role-where">Okomu Oil Palm Company</p>
+                            </div>
+                            <p class="role-dates">March 2026 to May 2026</p>
+                        </div>
+                        <ul>
+                            <li>Built HarvestGuard, an offline-first Flutter app for remote plantations, with an
+                                on-device TensorFlow Lite model counting fresh fruit bunches.</li>
+                            <li>Geofenced 1,126 plot boundaries from GeoJSON to identify each worker's plot by GPS,
+                                with offline map tiles and Isar sync.</li>
+                        </ul>
+                    </li>
+
+                    <li class="role">
+                        <div class="role-head">
+                            <div>
+                                <h3>GIS Professional</h3>
+                                <p class="role-where">Enugu Geographic Information Service, Enugu</p>
                             </div>
                             <p class="role-dates">September 2025 to August 2026</p>
                         </div>
                         <ul>
-                            <li>Moved the state land survey archive into a central PostGIS database, digitising from
-                                QGIS connected straight to the server rather than to local files.</li>
-                            <li>Wrote the Datum Converter app so crews stopped doing local to Minna transforms by
-                                hand.</li>
-                            <li>Ran boundary verification and topology checks in ArcGIS Pro against high-resolution
-                                multispectral imagery.</li>
+                            <li>In a two-person technical team, owned the cadastral pipeline from raw CAD survey plans
+                                in DWG through to PostGIS, for the state land allocation platform.</li>
+                            <li>Built a Certificate of Occupancy extraction pipeline in Python that turned more than
+                                32,000 scanned land title PDFs into structured records, packaged as a PySide6 desktop
+                                app for non-technical staff.</li>
+                            <li>Wrote the mobile tool for local to Minna datum conversion, and Python automation for
+                                the repetitive ArcGIS Pro and QGIS work.</li>
                         </ul>
                     </li>
 
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>Mobile and Machine Learning Engineer</h3>
-                                <p class="role-where">Skrind, remote</p>
+                                <h3>Mobile Engineering Lead</h3>
+                                <p class="role-where">Acceede, school management platform, remote</p>
                             </div>
-                            <p class="role-dates">February 2024 to January 2025</p>
+                            <p class="role-dates">March 2024 to present</p>
                         </div>
                         <ul>
-                            <li>Built the diagnostic app in Flutter and Bloc around an on-device vision pipeline, 90%
-                                accuracy in testing.</li>
-                            <li>Stood up the FastAPI and Docker back end for patient data, encrypted at rest and in
-                                transit.</li>
-                            <li>Wrote the offline-first sync engine so a clinic with no connection could still
-                                complete a screening.</li>
+                            <li>Brought in after four previous engineers to rescue the product: stabilised the Parents
+                                app and cleared the critical issues holding it back.</li>
+                            <li>Built the Teachers and Admin apps from scratch in Flutter. I lead all three, two of
+                                them live on Google Play, alongside an internal geolocation tool for setting school
+                                locations.</li>
+                            <li>Crash rate down 75% and cold start down 40% after reworking the networking and state
+                                layers; payment completion runs at 99.9%.</li>
                         </ul>
                     </li>
 
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>Mobile and Geospatial Developer</h3>
+                                <h3>Geospatial Mobile Developer</h3>
                                 <p class="role-where">Milsat Technologies, Abuja</p>
                             </div>
                             <p class="role-dates">July 2023 to August 2024</p>
                         </div>
                         <ul>
-                            <li>Led LOCI and VCN, the two mapping apps the commercial side sold; revenue on those
-                                offerings grew 50%.</li>
-                            <li>Raised field collection accuracy 40% with geometry snapping and offline polygon
-                                validation rules.</li>
-                            <li>Built practitioner location tracking for the Veterinary Council of Nigeria.</li>
+                            <li>Added real-time geolocation to the Veterinary Council of Nigeria's Flutter app, for
+                                tracking registered practitioners.</li>
+                            <li>Co-built the front end of LOCI, the location intelligence product, on Mapbox and
+                                Google Maps.</li>
                         </ul>
                     </li>
 
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>Machine Learning Tutor</h3>
-                                <p class="role-where">Developer Student Clubs, Akure</p>
+                                <h3>Freelance Geospatial and AI Developer</h3>
+                                <p class="role-where">Remote</p>
+                            </div>
+                            <p class="role-dates">January 2022 to present</p>
+                        </div>
+                        <ul>
+                            <li>Built a mobile computer vision app in Flutter and TensorFlow Lite that reads any
+                                rapid diagnostic test kit on the handset, at 91% accuracy.</li>
+                            <li>Built ride matching and navigation for Soole on the Mapbox Navigation SDK, and a turn
+                                by turn navigation engine.</li>
+                            <li>Supported UNB Geomatics MSc research with Python machine learning pipelines.</li>
+                        </ul>
+                    </li>
+
+                    <li class="role">
+                        <div class="role-head">
+                            <div>
+                                <h3>Machine Learning Lead</h3>
+                                <p class="role-where">Developer Student Club, Akure</p>
                             </div>
                             <p class="role-dates">March 2020 to December 2021</p>
                         </div>
                         <ul>
-                            <li>Taught Python, data science and machine learning to student cohorts, with 85%
-                                satisfaction across the courses.</li>
-                            <li>Finished in the top 15% on several Zindi Africa competitions, mostly terrain
-                                classification.</li>
+                            <li>Wrote and taught the machine learning curriculum, explaining the maths to people who
+                                had not met it before. 85% learner satisfaction.</li>
                         </ul>
                     </li>
 
                     <li class="role">
                         <div class="role-head">
                             <div>
-                                <h3>B.Tech, Remote Sensing and Geospatial Information Systems</h3>
+                                <h3>B.Tech, Remote Sensing and Geoscience Information System</h3>
                                 <p class="role-where">Federal University of Technology Akure</p>
                             </div>
-                            <p class="role-dates">GPA 4.25 of 5.00</p>
+                            <p class="role-dates">January 2018 to December 2023</p>
                         </div>
                         <ul>
-                            <li>First place, Ditch Plastic Hackathon, for geospatial tracking of marine and urban
-                                plastic pollution.</li>
+                            <li>CGPA 4.25 of 5.00, Second Class Upper. Taught and assessed entirely in English.</li>
                             <li>Coursework that still earns its keep: digital image processing, SAR interferometry,
                                 geostatistics, numerical computing in Python.</li>
                         </ul>
                     </li>
                 </ul>
+            </div>
+        </section>
+
+        <section class="band" id="thesis">
+            <div class="wrap">
+                <h2>Thesis and credentials</h2>
+                <p class="band-note">
+                    <strong>Flood Detection, Mapping and Management in Adamawa State, Nigeria, with SAR.</strong>
+                    An automated Google Earth Engine pipeline over Sentinel-1: Refined Lee speckle filtering, then
+                    thresholding to map the flood extent, at about 95% accuracy. FloodLens grew out of it.
+                </p>
+
+                <dl class="tools">
+                    <div>
+                        <dt>Degree</dt>
+                        <dd>B.Tech, Remote Sensing and Geoscience Information System, Federal University of Technology
+                            Akure. Certificate issued April 2024.</dd>
+                    </div>
+                    <div>
+                        <dt>Membership</dt>
+                        <dd>ISPRS STEP individual member, 2026.</dd>
+                    </div>
+                    <div>
+                        <dt>Competitions</dt>
+                        <dd>First place, Ditch Plastic Hackathon, for geospatial AI mapping plastic waste. Top 15% in
+                            Zindi machine learning competitions.</dd>
+                    </div>
+                    <div>
+                        <dt>National service</dt>
+                        <dd>NYSC, June 2024 to June 2025, as IT and Systems Developer at Beejeomatics Global.</dd>
+                    </div>
+                </dl>
             </div>
         </section>
 
@@ -461,17 +594,18 @@
                     </div>
                     <div>
                         <dt>Geospatial</dt>
-                        <dd>PostGIS and PostgreSQL, Google Earth Engine, Sentinel-1 SAR, QGIS, ArcGIS Pro, GeoPandas,
-                            Shapely, coordinate and datum transforms, raster and vector processing.</dd>
+                        <dd>PostGIS and PostgreSQL, Google Earth Engine, Sentinel-1 SAR, QGIS, ArcGIS Pro, GDAL, ENVI,
+                            GeoPandas, Rasterio, Shapely, coordinate and datum transforms.</dd>
                     </div>
                     <div>
                         <dt>Machine learning</dt>
-                        <dd>TensorFlow Lite on device, PyTorch, scikit-learn, computer vision, spatial modelling.</dd>
+                        <dd>TensorFlow and TensorFlow Lite on device, PyTorch with TorchGeo, scikit-learn, XGBoost,
+                            computer vision, spatial modelling.</dd>
                     </div>
                     <div>
                         <dt>Back end and tooling</dt>
-                        <dd>Python and FastAPI, Docker, REST APIs, Git and GitHub Actions, Play Store and App Store
-                            release pipelines, Linux.</dd>
+                        <dd>Python, SQL and R, FastAPI, Docker, REST APIs, AWS, Firebase, Git and GitHub Actions,
+                            Play Store release pipelines, Linux.</dd>
                     </div>
                 </dl>
             </div>
@@ -511,7 +645,7 @@
     <footer class="foot">
         <div class="wrap foot-inner">
             <span>Christopher Adedeji Somoye, 2026</span>
-            <span>Last updated November 2026</span>
+            <span>Last updated December 2026</span>
         </div>
     </footer>
 
