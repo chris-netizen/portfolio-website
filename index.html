@@ -341,17 +341,25 @@
                         </div>
                     </li>
 
-                    <li class="work-item no-shot" data-kind="geo">
+                    <li class="work-item" data-kind="geo">
+                        <div class="shot" data-gallery='["assets/images/geo_cofo_01.png"]'
+                            data-gallery-title="Certificate of Occupancy extraction">
+                            <img src="assets/images/geo_cofo_01.png"
+                                alt="The splitter window, with the input and output folders, the OCR settings and the run log"
+                                loading="lazy">
+                        </div>
                         <div class="work-body">
                             <h3>Certificate of Occupancy extraction</h3>
                             <p class="work-year">ENGIS, Enugu State</p>
                             <p>
-                                Thirty-two thousand scanned land title PDFs, none of them structured. A Python
-                                pipeline reads them with PyMuPDF and Tesseract and reconciles names and plot
-                                references with fuzzy matching, wrapped in a PySide6 desktop app so registry staff can
-                                run it without going near a terminal.
+                                Thirty-two thousand scanned land titles. OCR reorders these scans, so nothing is read
+                                by position: on one certificate the day of the month landed forty words from its own
+                                label, and every field is located by the printed boilerplate around it instead. Pages
+                                are classified as front sheet or title plan rather than counted in twos, since one
+                                missing plan sheet would shift every record after it. A field OCR mangles is left
+                                blank and flagged, because a plausible wrong date corrupts a register quietly.
                             </p>
-                            <p class="stack">Python, PyMuPDF, Tesseract OCR, RapidFuzz, PySide6</p>
+                            <p class="stack">Python, pypdf, Tesseract OCR, pdf2image, PySide6</p>
                         </div>
                     </li>
 
