@@ -261,6 +261,12 @@ a:hover { color: var(--ink); }
   margin-bottom: var(--s-6);
 }
 
+/* A link row belonging to the band itself, not to a project row. Project rows
+   sit deeper, so the child combinator leaves their own .work-links alone. */
+.band .wrap > .work-links {
+  margin-bottom: var(--s-6);
+}
+
 /* ---------- Work filter ---------- */
 
 .filters {
